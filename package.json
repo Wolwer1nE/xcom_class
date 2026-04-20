@@ -1,0 +1,23 @@
+{
+    "name": "phaser4-xcom",
+    "version": "0.1.0",
+    "description": "A remake of the original XCOM: UFO Defense using Phaser 4.",
+    "type": "module",
+    "engines": {
+        "node": ">= 20.0.0"
+    },
+    "dependencies": {
+        "phaser": "4.0.0"
+    },
+    "devDependencies": {
+        "typescript": "^5.0.0",
+        "vite":"8.0.8"
+    }, 
+    "scripts": {
+        "dev": "vite",
+        "build": "tsc && vite build",
+        "preview": "vite preview"
+    },
+    "license": "MIT"
+
+}
