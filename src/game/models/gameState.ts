@@ -10,7 +10,8 @@ export function CreateDefaultState() : GameState {
                 maxHealth: 100,
                 actionPoints: 2,
                 maxActionPoints: 2,
-                position: { x: 0, y: 0 }
+                position: { x: 0, y: 0 },
+                faction: 'friendly'
             },
             {
                 id: "bravo",
@@ -19,7 +20,8 @@ export function CreateDefaultState() : GameState {
                 maxHealth: 100,
                 actionPoints: 2,
                 maxActionPoints: 2,
-                position: { x: 3, y: 3 }
+                position: { x: 3, y: 3 },
+                faction: 'friendly'
             },
             {
                 id: "charlie",
@@ -28,7 +30,8 @@ export function CreateDefaultState() : GameState {
                 maxHealth: 100,
                 actionPoints: 2,
                 maxActionPoints: 2,
-                position: { x: 5, y: 5 }
+                position: { x: 5, y: 5 },
+                faction: 'friendly'
             }
         ],
         selectedUnitId: null
